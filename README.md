@@ -1,4 +1,4 @@
-# 🎉 Freshers' Party 2026 — Automated Event Pass Generator & Email Distributor 🎉
+# 🎉 Freshers' Party 2026 — Automated Event Pass Generator & Email Distributor 
 
 ✨ **Kasturba DSEU Pitampura Campus** ✨  
 **Event:** Freshers' Party 2026 — *Freshtastic Fusion*  
